@@ -50,7 +50,7 @@ const Map: FC = () => {
         router.push({
           pathname: '/map/[slug]',
           query: {
-            slug: feature.properties.slug,
+            slug: feature.properties.id,
           },
         })
       },

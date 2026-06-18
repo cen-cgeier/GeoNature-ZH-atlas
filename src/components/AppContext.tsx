@@ -93,7 +93,7 @@ const AppContextProvider: FC<AppContextProviderProps> = ({ children }) => {
     if (router.query.slug && geoJSON.features.length > 0) {
       const newResults = { ...geoJSON }
       const newFeature = newResults.features.find(
-        (f) => f.properties.slug === router.query.slug
+        (f) => f.properties.id.toString() === router.query.slug
       )
 
       newResults.features = [newFeature]

@@ -29,7 +29,7 @@ const Item: FC<ItemProps> = ({ value }) => {
     router.push({
       pathname: '/map/[slug]',
       query: {
-        slug: value.slug,
+        slug: value.id,
       },
     })
   }

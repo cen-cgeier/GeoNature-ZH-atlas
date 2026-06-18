@@ -58,10 +58,10 @@ module.exports = {
     fs.writeFileSync('./public/geonature.pbf', buffer)
 
     const routes = geojson.features.reduce((acc, value) => {
-      acc[`/map/${value.properties.slug}`] = {
+      acc[`/map/${value.properties.id}`] = {
         page: '/map/[slug]',
         query: {
-          slug: value.properties.slug,
+          slug: value.properties.id,
         },
       }
 
